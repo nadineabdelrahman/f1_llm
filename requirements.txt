@@ -1,0 +1,15 @@
+# Python 3.12 recommended. Preserve the versions used by the saved model.
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+shap==0.54.1
+# Runtime, embedding classifier and visualization.
+matplotlib>=3.9,<4
+sentence-transformers>=3.4,<6
+torch>=2.2,<3
+neo4j>=5.26,<7
+groq>=0.15,<2
+streamlit>=1.49,<2
+graphviz>=0.20,<1
+# Final report generation; does not affect the model.
+reportlab>=4,<5

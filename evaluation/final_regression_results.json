@@ -1,0 +1,37 @@
+[
+  {
+    "test": "retrieval",
+    "module": "evaluation.evaluate_retrieval",
+    "passed": true,
+    "returncode": 0,
+    "expected_summary": "QA: 43/43 passed"
+  },
+  {
+    "test": "query_edges",
+    "module": "evaluation.test_query_edges",
+    "passed": true,
+    "returncode": 0,
+    "expected_summary": "Query edge cases: 5/5 passed"
+  },
+  {
+    "test": "session",
+    "module": "ui.test_session",
+    "passed": true,
+    "returncode": 0,
+    "expected_summary": "Session integration: 13/13 passed"
+  },
+  {
+    "test": "fallback",
+    "module": "evaluation.test_fallback",
+    "passed": true,
+    "returncode": 0,
+    "expected_summary": "Fallback regression: 4/4 groups passed"
+  },
+  {
+    "test": "plot",
+    "module": "evaluation.test_plot_labels",
+    "passed": true,
+    "returncode": 0,
+    "expected_summary": "SHAP display labels: passed"
+  }
+]

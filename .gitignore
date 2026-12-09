@@ -1,0 +1,31 @@
+# Local secrets (never commit these, even to a private repo)
+.env
+.env.*
+!.env.example
+config.txt
+config.local.txt
+*.pem
+*.key
+.streamlit/secrets.toml
+# Local environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+# Live logs can contain user input. Ship only a reviewed sample in evaluation/.
+logs/
+# Local archives and working copies
+*.zip
+*.bak
+
+.venv/
+.venv_backup/
+__pycache__/
+*.pyc
+.env
+.DS_Store

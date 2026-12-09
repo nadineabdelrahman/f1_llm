@@ -1,0 +1,5 @@
+family,setting,validation_AP
+Logistic regression,C=0.1,0.7158547487071532
+Logistic regression,C=1.0,0.7128036099230541
+Random forest,"depth=12, leaf=3",0.7019245243841995
+Random forest,"depth=12, leaf=8",0.7174338144398552

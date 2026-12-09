@@ -1,0 +1,321 @@
+{
+  "case": 4,
+  "driverId": 807,
+  "raceId": 1134,
+  "status": "ok",
+  "probability": 0.007830260397870934,
+  "threshold": 0.3963032051264846,
+  "predicted_class": 0,
+  "actual_podium": 0,
+  "actual_finish": 18,
+  "correct": true,
+  "additivity_passed": true,
+  "probability_matches": true,
+  "cutoff_verified": true,
+  "additivity_error": 2.949029909160572e-17,
+  "prediction": {
+    "status": "ok",
+    "model": "Random forest",
+    "probability": 0.007830260397870934,
+    "percentage": 0.78,
+    "threshold": 0.3963032051264846,
+    "predicted_class": 0,
+    "prediction": "Not Podium",
+    "features": {
+      "grid": 16.0,
+      "grid_nonstandard": 0,
+      "qualifying_position": 16.0,
+      "q1_relative_gap": 0.0128270997518176,
+      "driver_podium_last5": 0.0,
+      "driver_finish_last5": 9.4,
+      "driver_points_last5": 3.2,
+      "driver_prior_starts": 219,
+      "constructor_podium_last5": 0.0,
+      "driver_standing_points": 22.0,
+      "driver_standing_position": 11.0,
+      "driver_standing_wins": 0.0,
+      "constructor_standing_points": 27.0,
+      "constructor_standing_position": 7.0,
+      "constructor_standing_wins": 0.0,
+      "circuit_prior_podium_rate": 0.0,
+      "age": 36.941820670773446,
+      "home_race": 0.0,
+      "round": 14,
+      "driverId_category": 807,
+      "constructorId_category": 210,
+      "circuitId_category": 13
+    }
+  },
+  "explanation": {
+    "status": "ok",
+    "probability": 0.007830260397870934,
+    "base_probability": 0.24695293080175676,
+    "positive_features": [
+      {
+        "feature": "driver_prior_starts",
+        "value": 219,
+        "shap_value": 0.00041415479948845414,
+        "percentage_points": 0.041
+      }
+    ],
+    "negative_features": [
+      {
+        "feature": "grid",
+        "value": 16.0,
+        "shap_value": -0.04500881632673654,
+        "percentage_points": -4.501
+      },
+      {
+        "feature": "qualifying_position",
+        "value": 16.0,
+        "shap_value": -0.042070971249652395,
+        "percentage_points": -4.207
+      },
+      {
+        "feature": "driver_points_last5",
+        "value": 3.2,
+        "shap_value": -0.02387513934587595,
+        "percentage_points": -2.388
+      },
+      {
+        "feature": "constructor_standing_position",
+        "value": 7.0,
+        "shap_value": -0.017160740744645776,
+        "percentage_points": -1.716
+      },
+      {
+        "feature": "driver_podium_last5",
+        "value": 0.0,
+        "shap_value": -0.014522163054355662,
+        "percentage_points": -1.452
+      }
+    ],
+    "all_contributions": [
+      {
+        "feature": "grid",
+        "value": 16.0,
+        "shap_value": -0.04500881632673654,
+        "percentage_points": -4.501
+      },
+      {
+        "feature": "grid_nonstandard",
+        "value": 0,
+        "shap_value": 0.0,
+        "percentage_points": 0.0
+      },
+      {
+        "feature": "qualifying_position",
+        "value": 16.0,
+        "shap_value": -0.042070971249652395,
+        "percentage_points": -4.207
+      },
+      {
+        "feature": "q1_relative_gap",
+        "value": 0.0128270997518176,
+        "shap_value": -0.008163287222729866,
+        "percentage_points": -0.816
+      },
+      {
+        "feature": "driver_podium_last5",
+        "value": 0.0,
+        "shap_value": -0.014522163054355662,
+        "percentage_points": -1.452
+      },
+      {
+        "feature": "driver_finish_last5",
+        "value": 9.4,
+        "shap_value": -0.00909851614305358,
+        "percentage_points": -0.91
+      },
+      {
+        "feature": "driver_points_last5",
+        "value": 3.2,
+        "shap_value": -0.02387513934587595,
+        "percentage_points": -2.388
+      },
+      {
+        "feature": "driver_prior_starts",
+        "value": 219,
+        "shap_value": 0.00041415479948845414,
+        "percentage_points": 0.041
+      },
+      {
+        "feature": "constructor_podium_last5",
+        "value": 0.0,
+        "shap_value": -0.01235536064310854,
+        "percentage_points": -1.236
+      },
+      {
+        "feature": "driver_standing_points",
+        "value": 22.0,
+        "shap_value": -0.009412535249877906,
+        "percentage_points": -0.941
+      },
+      {
+        "feature": "driver_standing_position",
+        "value": 11.0,
+        "shap_value": -0.012936443532242327,
+        "percentage_points": -1.294
+      },
+      {
+        "feature": "driver_standing_wins",
+        "value": 0.0,
+        "shap_value": -0.006727195469695482,
+        "percentage_points": -0.673
+      },
+      {
+        "feature": "constructor_standing_points",
+        "value": 27.0,
+        "shap_value": -0.005817370845944593,
+        "percentage_points": -0.582
+      },
+      {
+        "feature": "constructor_standing_position",
+        "value": 7.0,
+        "shap_value": -0.017160740744645776,
+        "percentage_points": -1.716
+      },
+      {
+        "feature": "constructor_standing_wins",
+        "value": 0.0,
+        "shap_value": -0.00839120691540107,
+        "percentage_points": -0.839
+      },
+      {
+        "feature": "circuit_prior_podium_rate",
+        "value": 0.0,
+        "shap_value": -0.0013001518877657364,
+        "percentage_points": -0.13
+      },
+      {
+        "feature": "age",
+        "value": 36.941820670773446,
+        "shap_value": -0.0009390386569017122,
+        "percentage_points": -0.094
+      },
+      {
+        "feature": "home_race",
+        "value": 0.0,
+        "shap_value": 0.0,
+        "percentage_points": 0.0
+      },
+      {
+        "feature": "round",
+        "value": 14,
+        "shap_value": -0.0016080470085886448,
+        "percentage_points": -0.161
+      },
+      {
+        "feature": "driverId_category",
+        "value": 807,
+        "shap_value": -0.007980958268853271,
+        "percentage_points": -0.798
+      },
+      {
+        "feature": "constructorId_category",
+        "value": 210,
+        "shap_value": -0.0119562456526725,
+        "percentage_points": -1.196
+      },
+      {
+        "feature": "circuitId_category",
+        "value": 13,
+        "shap_value": -0.00021263698527271066,
+        "percentage_points": -0.021
+      }
+    ],
+    "global_importance": [
+      {
+        "feature": "grid",
+        "mean_absolute_SHAP": 0.048325869424656
+      },
+      {
+        "feature": "qualifying_position",
+        "mean_absolute_SHAP": 0.0467998091772435
+      },
+      {
+        "feature": "driver_points_last5",
+        "mean_absolute_SHAP": 0.0245140739623007
+      },
+      {
+        "feature": "constructor_standing_position",
+        "mean_absolute_SHAP": 0.0204699361104594
+      },
+      {
+        "feature": "driver_podium_last5",
+        "mean_absolute_SHAP": 0.0184222992861796
+      }
+    ],
+    "additivity_error": 2.949029909160572e-17,
+    "additivity_passed": true,
+    "disclaimer": "SHAP contributions describe model associations, not causal effects."
+  },
+  "pre_race_context": {
+    "status": "ok",
+    "race": {
+      "Race": "Belgian Grand Prix",
+      "Year": 2024,
+      "Date": "2024-07-28"
+    },
+    "driver_circuit_history": [
+      {
+        "Driver": "Nico H\u00fclkenberg",
+        "Circuit": "Circuit de Spa-Francorchamps",
+        "Previous_Entries": 10,
+        "Previous_Wins": 0,
+        "Previous_Podiums": 0,
+        "Average_Finish": 11.7,
+        "Last_Race_Date": "2023-07-30"
+      }
+    ],
+    "constructor_season_history": [
+      {
+        "Constructor": "Haas F1 Team",
+        "Entries": 26,
+        "Classified": 24,
+        "Podiums": 0,
+        "Reliability": 0.9231,
+        "Last_Race_Date": "2024-07-21"
+      }
+    ],
+    "driver_recent_form": [
+      {
+        "Race": "Hungarian Grand Prix",
+        "Year": 2024,
+        "Date": "2024-07-21",
+        "Finish": 13,
+        "Points": 0.0
+      },
+      {
+        "Race": "British Grand Prix",
+        "Year": 2024,
+        "Date": "2024-07-07",
+        "Finish": 6,
+        "Points": 8.0
+      },
+      {
+        "Race": "Austrian Grand Prix",
+        "Year": 2024,
+        "Date": "2024-06-30",
+        "Finish": 6,
+        "Points": 8.0
+      },
+      {
+        "Race": "Spanish Grand Prix",
+        "Year": 2024,
+        "Date": "2024-06-23",
+        "Finish": 11,
+        "Points": 0.0
+      },
+      {
+        "Race": "Canadian Grand Prix",
+        "Year": 2024,
+        "Date": "2024-06-09",
+        "Finish": 11,
+        "Points": 0.0
+      }
+    ],
+    "data_cutoff": "2024-07-28",
+    "leakage_rule": "Only races strictly before the target race date are included."
+  }
+}

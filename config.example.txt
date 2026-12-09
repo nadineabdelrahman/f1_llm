@@ -1,0 +1,5 @@
+# Copy to config.txt locally and set the original Milestone 2 Neo4j credentials.
+URI=neo4j+s://YOUR_INSTANCE.databases.neo4j.io
+USERNAME=neo4j
+PASSWORD=YOUR_NEO4J_PASSWORD
+DATABASE=neo4j

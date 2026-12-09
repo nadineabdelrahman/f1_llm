@@ -1,0 +1,13 @@
+term,coefficient
+qualifying_position <= 6.00,0.08795981289594057
+grid <= 6.00,0.0768980215915052
+driver_points_last5 > 7.80,0.05295444614227718
+driver_podium_last5 > 0.20,0.043066293168650974
+constructor_standing_position <= 3.00,0.04172057459712795
+constructor_podium_last5 > 0.20,0.03425118390665575
+driver_standing_points > 57.00,0.03368425107021706
+driver_finish_last5 <= 7.40,0.02902013248171107
+constructor_standing_wins > 0.00,0.02640826145506652
+constructor_standing_wins_is_missing=observed,-0.02355528324115763
+driver_standing_wins > 0.00,0.022058270142800828
+constructor_standing_points_is_missing=observed,0.021432439931527023

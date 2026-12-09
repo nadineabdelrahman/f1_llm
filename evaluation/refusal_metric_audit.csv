@@ -1,0 +1,10 @@
+model,style,refusal_items,original_refusal_proxy,contraction_aware_refusal,exact_refusal_wording,original_correctness_proxy,correctness_adjusted_for_refusal_only
+openai/gpt-oss-20b,zero_shot,6,1.0,1.0,0.0,0.9148936170212766,0.9148936170212766
+openai/gpt-oss-20b,few_shot,6,1.0,1.0,1.0,0.9148936170212766,0.9148936170212766
+openai/gpt-oss-20b,improved,6,1.0,1.0,1.0,0.9361702127659575,0.9361702127659575
+openai/gpt-oss-120b,zero_shot,6,0.0,1.0,0.0,0.851063829787234,0.9787234042553191
+openai/gpt-oss-120b,few_shot,6,1.0,1.0,1.0,0.9361702127659575,0.9361702127659575
+openai/gpt-oss-120b,improved,6,1.0,1.0,1.0,0.9574468085106383,0.9574468085106383
+qwen/qwen3.8-27b,zero_shot,6,1.0,1.0,0.0,0.9148936170212766,0.9148936170212766
+qwen/qwen3.8-27b,few_shot,6,1.0,1.0,1.0,0.9361702127659575,0.9361702127659575
+qwen/qwen3.8-27b,improved,6,1.0,1.0,1.0,0.8936170212765957,0.8936170212765957

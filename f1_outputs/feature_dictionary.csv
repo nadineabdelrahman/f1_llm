@@ -1,0 +1,9 @@
+group,features,justification
+grid,"grid, grid_nonstandard",Actual pre-start rank and non-standard start flag describe track position.
+qualifying,"qualifying_position, q1_relative_gap",Qualifying rank and same-session Q1 gap describe single-lap competitiveness; Q1 is comparable within a race.
+driver_form,"driver_podium_last5, driver_finish_last5, driver_points_last5, driver_prior_starts","Previous five recorded entries summarize recent outcomes; driver_prior_starts is a historical feature name counting prior entries, including non-starters."
+constructor_form,constructor_podium_last5,Previous five race-level team outcomes summarize current competitiveness without teammate leakage.
+standings,"driver_standing_points, driver_standing_position, driver_standing_wins, constructor_standing_points, constructor_standing_position, constructor_standing_wins","Strictly previous same-season snapshots describe championship form, without current-race points."
+circuit_history,circuit_prior_podium_rate,Only prior appearances measure driver–circuit experience; missing for first visits.
+context,"age, home_race, round","Age, round, and home indicator are known before the race; weak correlations do not establish causal effects."
+identity,"driverId_category, constructorId_category, circuitId_category",One-hot driver/team/circuit identities can learn stable differences; unseen categories are handled safely.

@@ -1,0 +1,68 @@
+status,ended_early,mechanical_retirement,Count
++1 Lap,True,0,1178
++2 Laps,True,0,208
++3 Laps,True,0,24
++4 Laps,True,0,6
++5 Laps,True,0,1
++6 Laps,True,0,2
++7 Laps,True,0,1
++8 Laps,True,0,2
+Accident,True,0,85
+Battery,True,1,5
+Brake duct,True,0,1
+Brakes,True,1,49
+Clutch,True,1,2
+Collision,True,0,150
+Collision damage,True,0,59
+Cooling system,True,1,1
+Damage,True,0,2
+Debris,True,0,1
+Differential,True,1,1
+Disqualified,False,0,8
+Disqualified,True,0,3
+Driveshaft,True,1,2
+Drivetrain,True,1,1
+ERS,True,1,5
+Electrical,True,1,14
+Electronics,True,1,4
+Engine,True,1,81
+Excluded,True,0,1
+Exhaust,True,1,5
+Finished,False,0,2403
+Front wing,True,0,3
+Fuel leak,True,1,2
+Fuel pressure,True,1,5
+Fuel pump,True,1,1
+Fuel system,True,1,1
+Gearbox,True,1,42
+Hydraulics,True,1,15
+Illness,True,0,3
+Mechanical,True,1,7
+Oil leak,True,1,10
+Oil pressure,True,1,2
+Out of fuel,True,0,1
+Overheating,True,1,8
+Power Unit,False,0,1
+Power Unit,True,1,41
+Power loss,True,1,13
+Puncture,True,0,7
+Radiator,True,1,3
+Rear wing,True,0,3
+Retired,True,0,50
+Seat,True,0,1
+Spark plugs,True,1,1
+Spun off,True,0,11
+Steering,True,1,2
+Suspension,True,1,25
+Technical,True,0,2
+Throttle,True,1,2
+Transmission,True,1,3
+Turbo,True,1,6
+Tyre,True,0,4
+Undertray,True,0,4
+Vibrations,True,0,2
+Water leak,True,1,4
+Water pressure,True,1,7
+Water pump,True,1,1
+Wheel,True,0,11
+Wheel nut,True,0,3
