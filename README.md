@@ -112,6 +112,5 @@ This produces `Milestone3_Report.pdf`, `evaluation/submission_status.json`, and 
 
 The app writes one JSONL record per model answer (and records deterministic refusal, clarification and routing turns) to `logs/llm_turns.jsonl`. Logs include question, intent, entities, template, query/parameters, context, prompt, answer, model, latency and token counts. Live logs are ignored by Git because future user input may be sensitive; a reviewed sample is included in `evaluation/sample_turn_log.jsonl`. API failures display only `API connection error` with the retrieved facts as fallback. No API key is logged. You can test missing-key behavior without touching your real key by setting `F1_DISABLE_LLM=1` for the test process. Never commit `.env`, `config.txt`, virtual environments or credentials, even when the repository is private.
 
-## Submission
 
-Submit the private GitHub repository on branch `Milestone3` through https://forms.gle/A43ddkNJEt3CJ8p67 by **10 December 2026, 23:59**. Keep it private until the first five minutes of the TA evaluation, when the assignment instructs the team to change it to public. Verify that neither the current tree nor previously committed history contains credentials. See `docs/SUBMISSION_CHECKLIST.md`.
+
