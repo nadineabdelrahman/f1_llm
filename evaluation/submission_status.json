@@ -1,0 +1,22 @@
+{
+  "ready_for_team_review": true,
+  "checks": {
+    "labelled_intent_set": true,
+    "current_intent_rows": true,
+    "intent_matrices_present": true,
+    "retrieval_tests": true,
+    "five_prediction_explanations": true,
+    "original_model_artifacts": true,
+    "llm_matrix_complete": true,
+    "qualitative_coverage": true,
+    "two_raters_required_fields": true,
+    "final_regression_suite": true,
+    "setup_files_present": true
+  },
+  "rule_accuracy": 0.96,
+  "embedding_accuracy": 0.88,
+  "required_ratings_completed": 240,
+  "required_rating_items": 240,
+  "archive_preview": false,
+  "scope": "Local artifact checks only; team must verify independent human rating provenance and GitHub submission."
+}

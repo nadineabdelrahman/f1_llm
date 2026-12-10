@@ -1,0 +1,7 @@
+model,rater,required_complete,total,fluency_mean,causal_flag_rate,correctness_n,correctness_mean,faithfulness_n,faithfulness_mean
+openai/gpt-oss-20b,1,40,40,4.45,0.0,36,0.5833333333333334,39,0.48717948717948717
+openai/gpt-oss-20b,2,40,40,4.475,0.025,40,1.0,40,1.0
+openai/gpt-oss-120b,1,40,40,4.6,0.0,39,0.6153846153846154,39,0.4358974358974359
+openai/gpt-oss-120b,2,40,40,4.65,0.025,40,1.0,40,0.975
+qwen/qwen3.8-27b,1,40,40,4.45,0.0,38,0.47368421052631576,40,0.475
+qwen/qwen3.8-27b,2,40,40,4.6,0.0,40,1.0,40,0.975
